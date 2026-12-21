@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Morvan Hsu – Product Management Portfolio</title>
+<meta name="description" content="Portfolio of an aspiring product manager who finds manual workflow problems and ships internal tools with AI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="name" href="#top">Morvan Hsu</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>I find what slows a team down, then build the fix.</h1>
+    <p>Aspiring product manager with hands-on experience in investigation and QA workflows. I talk to the people doing the work, define what to build, prototype it with AI, and improve it from their feedback.</p>
+    <div class="cta">
+      <a class="btn primary" href="#work">See the work</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <p class="lede">These are internal tools, so every screenshot uses sample data. Nothing shown belongs to a real subject, analyst or customer.</p>
+
+      <article class="case">
+        <div class="case-head">
+          <h3>One toolkit for an investigation and QA team</h3>
+          <span class="tags">Product strategy · Consistency · Roadmap</span>
+        </div>
+        <p class="intro">Analysts worked across separate pages and scripts that each looked and behaved differently. I turned them into one toolkit with a single sign-in, a shared layout and a consistent look, so a person who learns one tool already knows the rest.</p>
+        <p class="role"><b>My role:</b> product owner and builder. I gathered requirements from analysts, decided what to build first, prototyped with AI, tested, and iterated on feedback.</p>
+
+        <div class="facts">
+          <div><strong>7</strong>workflow tools under one home page</div>
+          <div><strong>21</strong>page tools in a browser extension</div>
+          <div><strong>5</strong>shared utilities in a side panel</div>
+          <div><strong>683</strong>real cases matched before the rewrite shipped</div>
+        </div>
+
+        <figure class="shot solo">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <img src="assets/screenshots/ns-1.jpg" width="1920" height="945" alt="Toolkit home page showing each workflow tool as a card, with the sidebar and theme toggle (sample data)" loading="eager" decoding="async">
+          <figcaption>The home page: every tool is one click away.</figcaption>
+        </figure>
+
+        <div class="map" role="img" aria-label="Diagram of the toolkit: shared foundation, seven workflow tools, access control and a browser extension">
+          <div class="layer"><span>Shared by every tool</span><div class="chips"><em>One sign-in</em><em>Consistent layout</em><em>Light and dark mode</em><em>Utilities side panel</em></div></div>
+          <div class="layer"><span>Workflow tools</span><div class="chips"><em class="hl">Template generator</em><em class="hl">Report builder</em><em class="hl">QA score dashboard</em><em>Lookup launcher</em><em>Search-string builder</em><em>Search-pair builder</em><em>Public-source search (testing)</em></div></div>
+          <div class="two">
+            <div><b>Access and data</b>Sign-in, rollout to testers first, and an automatic QA score feed.</div>
+            <div><b>Browser extension</b>Research and reporting helpers, in one panel.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-head">
+          <h3>Investigation template generator</h3>
+          <span class="tags">Workflow automation · Standardization</span>
+        </div>
+        <div class="shots">
+          <figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/screenshots/ns-2.jpg" width="1920" height="945" alt="Investigation template generator: choosing what was found (sample data)" loading="lazy" decoding="async"></figure>
+          <figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/screenshots/ns-3.jpg" width="1920" height="945" alt="Investigation template generator: the template updating live (sample data)" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="cols">
+          <div><h4>Problem</h4><p>Investigation templates were written by hand, so wording drifted between analysts and every report took longer than it needed to.</p></div>
+          <div><h4>What I did</h4><p>Defined what analysts choose from, then built a template that writes itself and updates as they work. One click copies it with formatting.</p></div>
+          <div><h4>Decision</h4><p>I removed the Generate button, presets and history, so the output is always current and there is less to learn. Before launch I matched 683 cases from the old version, so quality didn’t slip.</p></div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-head">
+          <h3>Investigation report builder</h3>
+          <span class="tags">Structured reporting · Quality control</span>
+        </div>
+        <div class="shots">
+          <figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/screenshots/ns-4.jpg" width="1920" height="945" alt="Investigation report builder: guided form sections (sample data)" loading="lazy" decoding="async"></figure>
+          <figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/screenshots/ns-5.jpg" width="1920" height="945" alt="Investigation report builder: the finished report (sample data)" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="cols">
+          <div><h4>Problem</h4><p>Investigation reports had to be consistent, but they were put together by hand from many separate findings.</p></div>
+          <div><h4>What I did</h4><p>Built a guided form for accounts, details and relatives. The report is created from what’s entered, so it always matches the data.</p></div>
+          <div><h4>Decision</h4><p>I chose consistency over flexibility: input limits, blocked special characters, and a warning before logging out with unsaved work.</p></div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-head">
+          <h3>QA score dashboard</h3>
+          <span class="tags">Analytics · Role-based views</span>
+        </div>
+        <div class="shots">
+          <figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/screenshots/ns-6.jpg" width="1920" height="945" alt="QA score dashboard: month summary and report list (sample data)" loading="lazy" decoding="async"></figure>
+          <figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/screenshots/ns-7.jpg" width="1920" height="945" alt="QA score dashboard: score breakdown or coach view (sample data)" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="cols">
+          <div><h4>Problem</h4><p>Analysts couldn’t easily see their own QA scores or why a score came out the way it did, and coaches had no team view.</p></div>
+          <div><h4>What I did</h4><p>Each analyst sees their own month, every report and the full score breakdown. Coaches also see their team.</p></div>
+          <div><h4>Decision</h4><p>When QA moved to number-based scoring, I updated the data feed and hid the text views rather than deleting them, so they can return. Scored reports are only added, never edited, which keeps the numbers trustworthy.</p></div>
+        </div>
+      </article>
+
+      <h3 class="sub">Also in the toolkit</h3>
+      <div class="also">
+        <div><h4>Browser extension</h4><p>21 page tools in one floating panel. It shows only the tools that fit the site you’re on, and nothing runs until you open it.</p></div>
+        <div><h4>Utilities side panel</h4><p>Notes with bookmarks, saved links, a case converter, an open-all-links tool and a sheet-based tracker, available inside the tools.</p></div>
+        <div><h4>Search and lookup tools</h4><p>A lookup launcher, a search-string builder with spreadsheet export, a search-pair builder, and a public-source search that’s still in testing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <p class="lede">Operations and data roles where I built the tools I needed.</p>
+
+      <div class="job">
+        <div class="when">Argus Solutions Inc.<br>14 months</div>
+        <div>
+          <h3>Data Analyst</h3>
+          <ul>
+            <li>Spotted bottlenecks in repetitive manual work and proposed and delivered fixes on my own initiative.</li>
+            <li>Turned operational problems into requirements: mapped workflows, defined features and refined them from user feedback.</li>
+            <li>Prioritized usability, efficiency and consistency, and kept improving each tool after launch.</li>
+            <li>Built and maintained a connected internal toolkit for automation, research, reporting and QA analytics.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">Appen<br>13 months</div>
+        <div>
+          <h3>Data Processing Associate</h3>
+          <ul>
+            <li>Processed large datasets, ran OCR tasks and managed data annotation for LLM training pipelines.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="skills"><strong>Product skills:</strong> problem identification, requirements analysis, workflow mapping, feature planning, root cause analysis, user feedback analysis, documentation. <strong>Technical fluency:</strong> SQL, JavaScript, REST APIs, Google APIs, Cloudflare Workers, Git and GitHub, AI-assisted prototyping.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let’s talk about your next product.</h2>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/morvanhsu/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Morvan Jason S. Hsu · Pampanga, Philippines</div>
+</footer>
+
+</body>
+</html>
