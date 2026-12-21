@@ -2,7 +2,7 @@
 
 A single-page portfolio showing how I find slow, manual steps in a team's work, define what to build, prototype it with AI, and improve it from user feedback.
 
-**Live site:** [https://YOUR-USERNAME.github.io/YOUR-REPO/](https://dalewolf.github.io/my-portfolio/)
+**Live site:** [My Portfolio](https://dalewolf.github.io/my-portfolio/)
 
 ## What's on the page
 
